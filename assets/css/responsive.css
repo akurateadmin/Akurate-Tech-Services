@@ -1,0 +1,284 @@
+/* =======================================================
+   Responsive Styles
+   Akurate Tech Services
+   Mobile First Enhancements
+======================================================= */
+
+/* ==========================================
+   Large Screens (1400px and below)
+========================================== */
+
+@media (max-width: 1400px) {
+
+    .container {
+        width: min(1100px, 92%);
+    }
+
+}
+
+/* ==========================================
+   Laptops (1200px and below)
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .hero h2 {
+        font-size: 2.7rem;
+    }
+
+    section {
+        padding: 70px 0;
+    }
+
+}
+
+/* ==========================================
+   Tablets (992px and below)
+========================================== */
+
+@media (max-width: 992px) {
+
+    header .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero {
+        padding: 90px 20px;
+    }
+
+    .hero h2 {
+        font-size: 2.3rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-us ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+/* ==========================================
+   Large Phones (768px and below)
+========================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+
+        padding: 70px 20px;
+
+    }
+
+    .hero h2 {
+
+        font-size: 2rem;
+
+        line-height: 1.3;
+
+    }
+
+    .hero p {
+
+        font-size: 1rem;
+
+    }
+
+    section h2 {
+
+        font-size: 1.8rem;
+
+    }
+
+    .cards {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .why-us ul {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .tech-grid {
+
+        justify-content: center;
+
+    }
+
+    .btn-primary,
+    .btn-secondary {
+
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+
+    }
+
+}
+
+/* ==========================================
+   Small Phones (576px and below)
+========================================== */
+
+@media (max-width: 576px) {
+
+    body {
+
+        font-size: 15px;
+
+    }
+
+    header .container {
+
+        padding: 15px 0;
+
+    }
+
+    .logo h1 {
+
+        font-size: 1.3rem;
+
+        text-align: center;
+
+    }
+
+    nav ul {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+    nav li {
+
+        width: 100%;
+
+        text-align: center;
+
+    }
+
+    nav a {
+
+        display: block;
+
+        padding: 10px;
+
+    }
+
+    .hero h2 {
+
+        font-size: 1.8rem;
+
+    }
+
+    .hero p {
+
+        font-size: .95rem;
+
+    }
+
+    .card {
+
+        padding: 25px;
+
+    }
+
+    footer nav {
+
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+}
+
+/* ==========================================
+   Very Small Devices (360px and below)
+========================================== */
+
+@media (max-width: 360px) {
+
+    .hero h2 {
+
+        font-size: 1.5rem;
+
+    }
+
+    .hero {
+
+        padding: 60px 15px;
+
+    }
+
+    section {
+
+        padding: 60px 0;
+
+    }
+
+    section h2 {
+
+        font-size: 1.5rem;
+
+    }
+
+    .logo h1 {
+
+        font-size: 1.1rem;
+
+    }
+
+}
+
+/* ==========================================
+   Print Styles
+========================================== */
+
+@media print {
+
+    header,
+    footer,
+    .btn-primary,
+    .btn-secondary {
+
+        display: none;
+
+    }
+
+    body {
+
+        background: white;
+        color: black;
+
+    }
+
+    section {
+
+        padding: 20px 0;
+
+    }
+
+}

@@ -1,43 +1,257 @@
-body {
-    font-family: Arial, sans-serif;
-    margin:0;
-    line-height:1.6;
-    color:#333;
+/* ==========================================================================
+   AKURATE TECH SERVICES — RESPONSIVE STYLESHEET
+   Mobile-first breakpoints:
+   - Base styles in style.css target mobile (< 640px)
+   - sm:  640px  (large phones)
+   - md:  768px  (tablets)
+   - lg:  1024px (small laptops)
+   - xl:  1280px (desktops)
+   ========================================================================== */
+
+/* ==========================================================================
+   BASE (MOBILE) OVERRIDES — applies below 768px
+   ========================================================================== */
+@media (max-width: 767px) {
+
+  :root {
+    --fs-4xl: 2.25rem;
+    --fs-3xl: 1.75rem;
+    --fs-2xl: 1.4rem;
+    --fs-xl: 1.2rem;
+    --header-height: 68px;
+  }
+
+  .container {
+    padding-inline: var(--space-3);
+  }
+
+  .section {
+    padding-block: var(--space-6);
+  }
+
+  /* Navigation collapses to a mobile drawer */
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--header-height);
+    right: 0;
+    height: calc(100vh - var(--header-height));
+    width: min(320px, 80vw);
+    background-color: var(--color-white);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: var(--space-4);
+    box-shadow: var(--shadow-lg);
+    transform: translateX(100%);
+    transition: transform var(--transition-base);
+    overflow-y: auto;
+  }
+
+  .nav-menu.is-open {
+    transform: translateX(0);
+  }
+
+  .nav-menu li {
+    width: 100%;
+  }
+
+  .nav-link {
+    display: block;
+    width: 100%;
+    padding-block: var(--space-3);
+    border-bottom: 1px solid var(--color-mid-grey);
+  }
+
+  .nav-cta {
+    margin-left: 0;
+    margin-top: var(--space-3);
+    width: 100%;
+  }
+
+  .nav-cta .btn {
+    width: 100%;
+  }
+
+  /* Hero stacks vertically on mobile */
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero p.hero-lead {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-media {
+    order: -1;
+  }
+
+  /* Footer stacks into a single column */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Stats stack into 2 columns on small phones */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  /* Reduce back-to-top / whatsapp footprint on mobile */
+  .back-to-top {
+    width: 42px;
+    height: 42px;
+    right: var(--space-3);
+    bottom: var(--space-3);
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    left: var(--space-3);
+    bottom: var(--space-3);
+  }
+
+  .cta-band {
+    padding: var(--space-5) var(--space-3);
+  }
+
+  /* Service detail blocks stack on mobile */
+  .service-detail-grid {
+    grid-template-columns: 1fr !important;
+  }
 }
 
+/* ==========================================================================
+   SMALL PHONES — extra tightening below 400px
+   ========================================================================== */
+@media (max-width: 399px) {
+  :root {
+    --fs-4xl: 1.9rem;
+    --fs-3xl: 1.5rem;
+  }
 
-header {
-    background:#111827;
-    color:white;
-    padding:20px;
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn,
+  .cta-band .btn {
+    width: 100%;
+  }
 }
 
+/* ==========================================================================
+   TABLET — 768px to 1023px
+   ========================================================================== */
+@media (min-width: 768px) and (max-width: 1023px) {
 
-nav a {
-    color:white;
-    margin-right:15px;
-    text-decoration:none;
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: var(--space-5);
+  }
+
+  .hero p.hero-lead {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
+/* ==========================================================================
+   LAPTOP AND UP — 1024px+
+   ========================================================================== */
+@media (min-width: 1024px) {
+  .nav-toggle {
+    display: none;
+  }
 
-.hero {
-    padding:80px 20px;
-    text-align:center;
+  .nav-menu {
+    position: static;
+    height: auto;
+    width: auto;
+    flex-direction: row;
+    box-shadow: none;
+    transform: none;
+    padding: 0;
+    background-color: transparent;
+  }
+
+  .nav-menu li {
+    width: auto;
+  }
+
+  .nav-link {
+    border-bottom: none;
+    padding-block: 0;
+  }
+
+  .nav-cta {
+    width: auto;
+  }
+
+  .nav-cta .btn {
+    width: auto;
+  }
 }
 
+/* ==========================================================================
+   LARGE DESKTOP — 1440px+
+   ========================================================================== */
+@media (min-width: 1440px) {
+  :root {
+    --max-width: 1320px;
+  }
 
-.button {
-    background:#2563eb;
-    color:white;
-    padding:12px 25px;
-    text-decoration:none;
-    border-radius:5px;
+  .hero h1 {
+    font-size: 3.85rem;
+  }
 }
 
+/* ==========================================================================
+   PRINT STYLES
+   ========================================================================== */
+@media print {
+  .site-header,
+  .nav-toggle,
+  .back-to-top,
+  .whatsapp-float,
+  .site-footer .footer-social,
+  .cta-band {
+    display: none !important;
+  }
 
-footer {
-    background:#111827;
-    color:white;
-    text-align:center;
-    padding:20px;
+  body {
+    color: #000;
+  }
+
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
 }

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Akurate Tech Services</title>
+  <meta name="description" content="The page you're looking for could not be found. Return to the Akurate Tech Services homepage.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://akuratetechservices.com/404.html">
+
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0A2540">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="stylesheet" href="/assets/css/animations.css">
+
+  <style>
+    /* Page-specific styles for the 404 layout — kept minimal and scoped */
+    .error-page {
+      min-height: calc(100vh - var(--header-height));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-block: var(--space-8);
+      background: linear-gradient(160deg, var(--color-navy) 0%, var(--color-navy-dark) 100%);
+      color: var(--color-white);
+    }
+
+    .error-code {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(4rem, 12vw, 8rem);
+      color: var(--color-azure);
+      line-height: 1;
+      margin-bottom: var(--space-3);
+    }
+
+    .error-page h1 {
+      color: var(--color-white);
+      margin-bottom: var(--space-3);
+    }
+
+    .error-page p {
+      color: #C7D6E5;
+      max-width: 480px;
+      margin-inline: auto;
+      margin-bottom: var(--space-5);
+    }
+
+    .error-actions {
+      display: flex;
+      gap: var(--space-3);
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .error-links {
+      margin-top: var(--space-6);
+      display: flex;
+      gap: var(--space-4);
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .error-links a {
+      color: #9FC2F5;
+      font-family: var(--font-heading);
+      font-size: var(--fs-sm);
+      font-weight: 500;
+    }
+
+    .error-links a:hover {
+      color: var(--color-white);
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==========================================================================
+       HEADER / NAVIGATION
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="/index.html" class="nav-logo" aria-label="Akurate Tech Services — Home">
+        <img src="/assets/images/logo.svg" alt="" width="36" height="36">
+        <span>Akurate Tech</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <ul class="flex gap-4" style="list-style:none;">
+          <li><a href="/index.html" class="nav-link">Home</a></li>
+          <li><a href="/about.html" class="nav-link">About</a></li>
+          <li><a href="/services.html" class="nav-link">Services</a></li>
+          <li><a href="/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="/contact.html" class="btn btn-primary">Get a Free Consultation</a>
+        </div>
+      </nav>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="error-page">
+      <div class="container">
+        <div class="error-code" aria-hidden="true">404</div>
+        <h1>We Couldn't Find That Page</h1>
+        <p>The page you're looking for may have been moved, renamed, or no longer exists. Let's get you back on track.</p>
+
+        <div class="error-actions">
+          <a href="/index.html" class="btn btn-light">Back to Homepage</a>
+          <a href="/contact.html" class="btn btn-secondary" style="border-color: var(--color-white); color: var(--color-white);">Contact Us</a>
+        </div>
+
+        <nav class="error-links" aria-label="Helpful links">
+          <a href="/about.html">About Us</a>
+          <a href="/services.html">Our Services</a>
+          <a href="/contact.html">Contact</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer intentionally omitted on the 404 page to keep focus on recovery actions -->
+
+  <script src="/assets/js/navigation.js" defer></script>
+  <script src="/assets/js/script.js" defer></script>
+
+</body>
+</html>

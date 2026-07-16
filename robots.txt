@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /assets/documents/
+
+Sitemap: https://akuratetechservices.com/sitemap.xml
