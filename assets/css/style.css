@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    line-height:1.6;
+    color:#333;
+}
+
+
+header {
+    background:#111827;
+    color:white;
+    padding:20px;
+}
+
+
+nav a {
+    color:white;
+    margin-right:15px;
+    text-decoration:none;
+}
+
+
+.hero {
+    padding:80px 20px;
+    text-align:center;
+}
+
+
+.button {
+    background:#2563eb;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+
+footer {
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}

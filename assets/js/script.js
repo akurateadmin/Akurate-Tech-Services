@@ -1,0 +1,1 @@
+console.log("Akurate Tech Services website loaded successfully");
